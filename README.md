@@ -1,6 +1,6 @@
 <div align="center">
 
-# Steam Inventory Helper
+<h1>🧩 Steam Inventory Helper</h1>
 
 Source snapshot of the **Steam Inventory Helper** Manifest V3 browser extension: inventory pricing, trade-offer tooling, market helpers and integrations for third-party skin marketplaces.
 
